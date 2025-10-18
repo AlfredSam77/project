@@ -1,0 +1,79 @@
+/* Background Gradient */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #6a0dad, #b19cd9);
+  color: white;
+}
+
+/* Header + Navigation */
+header {
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+  text-align: top right;
+}
+
+nav a:hover {
+  color: #ff6b6b;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero-image {
+  width: 300px;
+  max-width: 90%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Features Section */
+.features-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.feature-box {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+.feature-box img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Red Explore Button */
+.explore-button {
+  display: inline-block;
+  background-color: red;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+.explore-button:hover {
+  background-color: darkred;
+}
